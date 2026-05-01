@@ -1,0 +1,7 @@
+#ifndef LIBURING_VERSION_H
+#define LIBURING_VERSION_H
+
+#define IO_URING_VERSION_MAJOR 
+#define IO_URING_VERSION_MINOR 
+
+#endif
